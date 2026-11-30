@@ -38,6 +38,11 @@ I build **open-source scientific AI pipelines**, **local-first automation tools*
 | [**info-radar**](https://github.com/Ferryyer/info-radar) | Zero-paid-API, zero-dependency RSS/Atom/arXiv radar with SQLite dedup & daily Markdown briefings<br>纯标准库信息雷达与每日简报 | Python stdlib · SQLite |
 | [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview-first one-way SJTU (JAccount) schedule sync to iCloud / Apple Calendar / CalDAV<br>交大日程到 iCloud / CalDAV 单向同步 | Python · CalDAV |
 | [**ees-stay-monitor-skill**](https://github.com/Ferryyer/ees-stay-monitor-skill) | Privacy-safe checker & quiet monitor for EU EES Schengen 90/180-day stay limits<br>欧盟 EES 申根停留期核查与静默监控 | Agent Skill |
+| [**multica-pr-autopilot**](https://github.com/Ferryyer/multica-pr-autopilot) | Deterministic PR delivery, `bwrap` read-only AI code review sandbox, batch `merge-tree` review & Feishu CAS decision bridge<br>确定性 PR 交付、只读审查沙箱、批量合流与飞书交互审批引擎 | Python · Git · bubblewrap · SQLite |
+| [**macos-cleaner**](https://github.com/Ferryyer/macos-cleaner) | Zero-dependency read-only macOS APFS disk diagnostics, copy-on-write clone accounting & mechanically gated cleanup<br>macOS 磁盘空间只读审计、APFS 克隆核算与门控清理方案校验 | Python stdlib · APFS · macOS |
+| [**session-reader**](https://github.com/Ferryyer/session-reader) | Read-only local transcript discovery, snapshot-bounded JSONL export & traceable Markdown rendering for Codex, Claude Code & Paseo<br>本地智能体会话只读提取与溯源 Markdown 渲染工具 | Python stdlib · SQLite · CLI |
+| [**antigravity-auto-title**](https://github.com/Ferryyer/antigravity-auto-title) | Standalone Paseo plugin & zero-dependency generator for structured Antigravity session titles with manual-rename protection<br>支持手动改名保护的 Paseo / Antigravity 会话自动命名插件 | TypeScript · Node.js · Python stdlib |
+| [**qrwatch**](https://github.com/Ferryyer/qrwatch) | Privacy-safe Windows desktop QR-code watcher with dry-run defaults, SHA-256 dedup, QQ Mail/SMTP alerts & PyInstaller build<br>默认 Dry-Run、SHA-256 去重的隐私安全桌面二维码巡检工具 | Python · OpenCV · mss · pystray |
 
 </div>
 
