@@ -1,130 +1,51 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ferryyer&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=Scientific%20AI%20·%20Local-first%20Tools%20·%20Agent%20Skills&descSize=18&descAlignY=65&descColor=aaaaff" width="100%"/>
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=800&lines=Scientific+AI+Pipelines+%F0%9F%94%AC;Multi-Agent+%7C+Local-first+%7C+Privacy-first;SJTU+%7C+From+raw+data+to+reproducible+results;Agent+Skills+for+Claude+Code+%2F+Codex+%2F+Antigravity+%F0%9F%A7%A9)](https://git.io/typing-svg)
-
-[![GitHub followers](https://img.shields.io/github/followers/Ferryyer?style=social&label=Follow)](https://github.com/Ferryyer)&nbsp;
-![Profile Views](https://komarev.com/ghpvc/?username=Ferryyer&color=58A6FF&style=flat-square&label=Profile+Views)&nbsp;
-[![GitHub Stars](https://img.shields.io/github/stars/Ferryyer?style=social)](https://github.com/Ferryyer)
+<a href="https://ferryyer.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ferryyer/Ferryyer/main/assets/hero-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ferryyer/Ferryyer/main/assets/hero-light.svg"/>
+    <img alt="Ferryyer — 愿你岁岁年年，奔走在你的热爱中。" src="https://raw.githubusercontent.com/Ferryyer/Ferryyer/main/assets/hero-light.svg" width="100%"/>
+  </picture>
+</a>
 
 </div>
 
----
+<br/>
 
-## 🧠 About Me
+## Open Source & Agent Skills
 
-I build **open-source scientific AI pipelines**, **local-first automation tools**, and modular [**Agent Skills**](https://agentskills.io) compatible with Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode. Currently at **Shanghai Jiao Tong University** (SJTU).
-
-我专注于开源科研多智能体管线、本地优先 / 隐私优先的自动化工具，以及可被各类 AI Agent 直接安装的 Skills。
-
-- 🔬 **Scientific AI** — deterministic physics/numerics (`pyFAI` / `SciPy` / `lmfit`) + LangGraph multi-agent orchestration for X-ray scattering and battery modeling
-- 🧪 **Reproducibility first** — Pareto optimization, adversarial leakage audits, results you can re-run
-- 🏠 **Local-first & privacy-safe** — tools that keep your data on your own machine or server
-- 🧩 **Agent Skills** — every project ships a skill: `npx skills add Ferryyer/<repo>`
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
+Install any project's [Agent Skill](https://agentskills.io) with `npx skills add Ferryyer/<repo>` · Interactive stage at [**ferryyer.github.io ↗**](https://ferryyer.github.io)
 
 | Project | What it does | Stack |
-|---|---|---|
-| [**giwaxs-agent**](https://github.com/Ferryyer/giwaxs-agent) | Deterministic 8-node multi-agent GIWAXS scattering, crystal orientation & perovskite phase analysis pipeline<br>掠入射广角 X 射线散射多智能体分析与钙钛矿相鉴定 | Python · pyFAI · SciPy · lmfit · LangGraph |
-| [**battery-fast-charge-modeling**](https://github.com/Ferryyer/battery-fast-charge-modeling) | Li-ion fast-charging SOH/EoL degradation modeling, Pareto protocol optimization & adversarial leakage audit<br>锂电池快充寿命建模、Pareto 寻优与对抗审计 | Python · scikit-learn · Optimization |
-| [**PaperQuay**](https://github.com/Ferryyer/PaperQuay) | Local-first AI paper workspace with keyless MinerU PDF→Markdown, PDF cover grid, Zotero & RAG<br>免 Key MinerU 解析的本地 AI 论文工作台 | Electron · React · TypeScript · SQLite |
-| [**gpu-queue**](https://github.com/Ferryyer/gpu-queue) | Inspire Queue: SSH-backed GPU task queue, web console, macOS widget & unified workbench<br>个人 GPU 任务队列、网页任务台与 Mac 工作台 | Dart · Flutter · Python · SSH |
-| [**info-radar**](https://github.com/Ferryyer/info-radar) | Zero-paid-API, zero-dependency RSS/Atom/arXiv radar with SQLite dedup & daily Markdown briefings<br>纯标准库信息雷达与每日简报 | Python stdlib · SQLite |
-| [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview-first one-way SJTU (JAccount) schedule sync to iCloud / Apple Calendar / CalDAV<br>交大日程到 iCloud / CalDAV 单向同步 | Python · CalDAV |
-| [**ees-stay-monitor-skill**](https://github.com/Ferryyer/ees-stay-monitor-skill) | Privacy-safe checker & quiet monitor for EU EES Schengen 90/180-day stay limits<br>欧盟 EES 申根停留期核查与静默监控 | Agent Skill |
-| [**multica-pr-autopilot**](https://github.com/Ferryyer/multica-pr-autopilot) | Deterministic PR delivery, `bwrap` read-only AI code review sandbox, batch `merge-tree` review & Feishu CAS decision bridge<br>确定性 PR 交付、只读审查沙箱、批量合流与飞书交互审批引擎 | Python · Git · bubblewrap · SQLite |
-| [**macos-cleaner**](https://github.com/Ferryyer/macos-cleaner) | Zero-dependency read-only macOS APFS disk diagnostics, copy-on-write clone accounting & mechanically gated cleanup<br>macOS 磁盘空间只读审计、APFS 克隆核算与门控清理方案校验 | Python stdlib · APFS · macOS |
-| [**session-reader**](https://github.com/Ferryyer/session-reader) | Read-only local transcript discovery, snapshot-bounded JSONL export & traceable Markdown rendering for Codex, Claude Code & Paseo<br>本地智能体会话只读提取与溯源 Markdown 渲染工具 | Python stdlib · SQLite · CLI |
-| [**antigravity-auto-title**](https://github.com/Ferryyer/antigravity-auto-title) | Standalone Paseo plugin & zero-dependency generator for structured Antigravity session titles with manual-rename protection<br>支持手动改名保护的 Paseo / Antigravity 会话自动命名插件 | TypeScript · Node.js · Python stdlib |
-| [**qrwatch**](https://github.com/Ferryyer/qrwatch) | Privacy-safe Windows desktop QR-code watcher with dry-run defaults, SHA-256 dedup, QQ Mail/SMTP alerts & PyInstaller build<br>默认 Dry-Run、SHA-256 去重的隐私安全桌面二维码巡检工具 | Python · OpenCV · mss · pystray |
-
-</div>
-
-> 💡 Install any project's Agent Skill directly: `npx skills add Ferryyer/<repo>`
+| :--- | :--- | :--- |
+| [**giwaxs-agent**](https://github.com/Ferryyer/giwaxs-agent) | Deterministic 8-node multi-agent GIWAXS scattering, crystal orientation & perovskite phase analysis<br>掠入射广角 X 射线散射多智能体分析与钙钛矿相鉴定管线 | `Python` · `pyFAI` · `SciPy` · `lmfit` · `LangGraph` |
+| [**battery-fast-charge-modeling**](https://github.com/Ferryyer/battery-fast-charge-modeling) | Reproducible Li-ion fast-charging SOH/EoL degradation modeling, Pareto optimization & leakage audit<br>可复现锂电池快充寿命建模、Pareto 寻优与结论对抗审计 | `Python` · `scikit-learn` · `Pareto` |
+| [**multica-pr-autopilot**](https://github.com/Ferryyer/multica-pr-autopilot) | Deterministic PR delivery, `bwrap` read-only AI code review sandbox, batch `merge-tree` & Feishu CAS bridge<br>确定性 PR 交付、只读审查沙箱、批量合流与飞书交互审批引擎 | `Python` · `Git` · `bubblewrap` · `SQLite` |
+| [**PaperQuay**](https://github.com/Ferryyer/PaperQuay) | Local-first AI paper workspace with keyless MinerU PDF→Markdown, cover grid, Zotero & local RAG<br>支持免 Key MinerU 轻量解析与封面网格的本地 AI 论文工作台 | `Electron` · `React` · `TypeScript` · `SQLite` |
+| [**gpu-queue**](https://github.com/Ferryyer/gpu-queue) | Inspire Queue: SSH-backed GPU task queue, web console, macOS widget & unified workbench<br>个人 SSH GPU 任务队列、网页任务台与 Mac 统一工作台 | `Dart` · `Flutter` · `Python` · `SSH` |
+| [**info-radar**](https://github.com/Ferryyer/info-radar) | Zero-paid-API, zero-dependency Python stdlib RSS/Atom/arXiv radar with SQLite dedup & daily briefings<br>零付费 API 纯标准库信息雷达与每日 Markdown 简报 | `Python stdlib` · `SQLite` |
+| [**macos-cleaner**](https://github.com/Ferryyer/macos-cleaner) | Read-only macOS APFS disk diagnostics, copy-on-write clone accounting & mechanically gated cleanup<br>macOS 磁盘空间只读审计、APFS 克隆核算与门控清理校验 | `Python stdlib` · `APFS` · `macOS` |
+| [**session-reader**](https://github.com/Ferryyer/session-reader) | Read-only local transcript discovery, snapshot-bounded JSONL export & traceable Markdown rendering<br>本地智能体会话只读提取与溯源 Markdown 渲染工具 | `Python stdlib` · `SQLite` · `CLI` |
+| [**antigravity-auto-title**](https://github.com/Ferryyer/antigravity-auto-title) | Standalone Paseo plugin & zero-dependency session title generator with manual-rename protection<br>支持手动改名保护的会话自动命名插件与生成器 | `TypeScript` · `Node.js` · `Python` |
+| [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview-first one-way campus schedule sync to iCloud / Apple Calendar / CalDAV<br>预览优先的日程单向 CalDAV / iCloud 同步工具 | `Python` · `CalDAV` |
+| [**ees-stay-monitor-skill**](https://github.com/Ferryyer/ees-stay-monitor-skill) | Privacy-safe checker & quiet recurring monitor for official EU EES Schengen 90/180-day stay limits<br>隐私安全的欧盟 EES 申根停留期核查与静默监控 | `Agent Skill` |
+| [**qrwatch**](https://github.com/Ferryyer/qrwatch) | Privacy-safe desktop QR-code watcher with dry-run defaults, SHA-256 dedup & SMTP alerts<br>默认 Dry-Run、SHA-256 去重的隐私安全桌面二维码巡检 | `Python` · `OpenCV` · `mss` |
 
 ---
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-[![My Skills](https://skillicons.dev/icons?i=python,typescript,js,dart,bash&theme=dark)](https://skillicons.dev)
-
-**AI / Scientific Computing**
-
-[![My Skills](https://skillicons.dev/icons?i=pytorch,sklearn,anaconda&theme=dark)](https://skillicons.dev)
-
-**Apps & Infra**
-
-[![My Skills](https://skillicons.dev/icons?i=react,electron,flutter,sqlite,docker,linux,apple,githubactions&theme=dark)](https://skillicons.dev)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ferryyer&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ferryyer&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0d1117"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Ferryyer&theme=github-dark-blue&hide_border=true&date_format=Y.j.n)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/58A6FF/Ferryyer" alt="Ferryyer's GitHub contribution chart" width="100%"/>
-
-</div>
-
----
-
-## 📦 GitHub Summary
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ferryyer&theme=github_dark" width="100%"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ferryyer&theme=github_dark" width="49%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ferryyer&theme=github_dark" width="49%"/>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ferryyer/Ferryyer/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ferryyer/Ferryyer/output/github-contribution-grid-snake.svg"/>
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Ferryyer/Ferryyer/output/github-contribution-grid-snake.svg"/>
+  <img alt="contribution-snake" src="https://raw.githubusercontent.com/Ferryyer/Ferryyer/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
 
 ---
 
-## 🖥️ Inspire Queue · 统一桌面应用
+## Inspire Queue · 统一桌面应用
 
 **[下载最新 Mac 版本与 SHA-256 校验和](https://github.com/Ferryyer/gpu-queue/releases/latest)** · [源码仓库](https://github.com/Ferryyer/gpu-queue)
 
@@ -166,24 +87,16 @@ I build **open-source scientific AI pipelines**, **local-first automation tools*
 
 </details>
 
----
-
-## 💬 Quote of the Day
+<br/>
 
 <div align="center">
 
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/piyushsuthar/github-readme-quotes)
-
-</div>
-
----
-
-<div align="center">
-
-*"Make it work, make it right, make it reproducible."*
-
-**Every pipeline I open-source is one less black box in science.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<a href="https://ferryyer.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ferryyer/Ferryyer/main/assets/footer-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ferryyer/Ferryyer/main/assets/footer-light.svg"/>
+    <img alt="愿你岁岁年年奔走在你的热爱中" src="https://raw.githubusercontent.com/Ferryyer/Ferryyer/main/assets/footer-light.svg" width="100%"/>
+  </picture>
+</a>
 
 </div>
