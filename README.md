@@ -1,5 +1,23 @@
 # Ferryyer
 
+Open-source research pipelines, privacy-first automation tools, and modular [Agent Skills](https://agentskills.io) compatible with Claude Code, Codex, Cursor, Antigravity, Gemini CLI, and OpenCode.
+
+## Open Source & Agent Skills · 开源项目与智能体技能索引
+
+Install any project's Agent Skill directly with `npx skills add <repo>`:
+
+| Project | Domain & Capability | Install Agent Skill |
+| :--- | :--- | :--- |
+| **[giwaxs-agent](https://github.com/Ferryyer/giwaxs-agent)** | Deterministic `pyFAI`/`SciPy`/`lmfit` + LangGraph 8-node multi-agent GIWAXS scattering & perovskite phase analysis pipeline<br>掠入射广角 X 射线散射（GIWAXS）确定性多智能体分析与钙钛矿相鉴定管线 | `npx skills add Ferryyer/giwaxs-agent` |
+| **[battery-fast-charge-modeling](https://github.com/Ferryyer/battery-fast-charge-modeling)** | Reproducible Li-ion battery fast-charging SOH/EoL modeling, multi-objective Pareto protocol optimization & adversarial leakage audit<br>可复现锂离子电池快充寿命建模、Pareto 多目标寻优与结论对抗审计管线 | `npx skills add Ferryyer/battery-fast-charge-modeling` |
+| **[PaperQuay](https://github.com/Ferryyer/PaperQuay)** | Local-first Electron + React + SQLite AI paper workspace fork with keyless MinerU PDF-to-Markdown parsing & PDF cover grid<br>支持免 Key MinerU 轻量 PDF 解析与封面网格的本地优先 AI 论文工作台 | `npx skills add Ferryyer/PaperQuay` |
+| **[info-radar](https://github.com/Ferryyer/info-radar)** | Zero-paid-API, zero-dependency Python stdlib RSS/Atom/arXiv feed filter, SQLite deduplicator & Markdown briefing generator<br>零付费 API、纯 Python 标准库 RSS/Atom 信息雷达与每日 Markdown 简报 | `npx skills add Ferryyer/info-radar` |
+| **[sjtu-calendar-sync](https://github.com/Ferryyer/sjtu-calendar-sync)** | Preview-first one-way SJTU (JAccount) schedule synchronization to iCloud / Apple Calendar / CalDAV<br>上海交通大学（JAccount）日程到 iCloud / CalDAV 的预览优先单向同步工具 | `npx skills add Ferryyer/sjtu-calendar-sync` |
+| **[ees-stay-monitor-skill](https://github.com/Ferryyer/ees-stay-monitor-skill)** | Privacy-safe checker and quiet recurring monitor for official EU Entry/Exit System (EES) Schengen 90/180-day stay limits<br>欧盟 EES 官方申根停留期核查与静默变更监控 Skill | `npx skills add Ferryyer/ees-stay-monitor-skill` |
+| **[gpu-queue](https://github.com/Ferryyer/gpu-queue)** | Inspire Queue: personal SSH-backed GPU task queue, web console, macOS widget & ServerBox unified desktop workbench<br>Inspire Queue：个人 GPU 任务队列、网页任务台与 Mac 统一工作台 | `npx skills add Ferryyer/gpu-queue` |
+
+---
+
 ## Inspire Queue · 统一桌面应用
 
 **[下载最新 Mac 版本与 SHA-256 校验和](https://github.com/Ferryyer/gpu-queue/releases/latest)** · [源码仓库](https://github.com/Ferryyer/gpu-queue)
