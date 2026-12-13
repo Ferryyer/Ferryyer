@@ -74,11 +74,15 @@ def test_project_downloads_link_to_their_own_latest_releases():
     rows = [line for line in readme.splitlines() if line.startswith("| [**")]
     assert "https://ferryyer.github.io/#index" in readme
     expected = {
+        "giwaxs-agent": "Wheel",
         "battery-fast-charge-modeling": "Wheel",
         "gpu-queue": "Mac DMG",
         "info-radar": "ZIP",
         "session-reader": "Wheel",
         "sjtu-canvas-review": "Wheel + ZIP",
+        "sjtu-calendar-sync": "ZIP",
+        "ees-stay-monitor-skill": "ZIP",
+        "qrwatch": "Wheel",
     }
     for name, label in expected.items():
         (row,) = [line for line in rows if line.startswith(f"| [**{name}**]")]
@@ -145,3 +149,41 @@ def test_noncommercial_labels_link_to_the_correct_project_terms():
         "info-radar",
         "sjtu-calendar-sync",
     }
+
+
+def test_offline_examples_stay_with_their_project_and_preview_options():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    intro = readme.partition("| [**")[0]
+    assert "Check file" in intro and "核验文件" in intro
+    _, opening, section = intro.partition("<details>")
+    examples, closing, _ = section.partition("</details>")
+    assert opening and closing and "<summary>" in examples
+    expected = {
+        "battery-fast-charge-modeling": "battery-model --demo --check-input",
+        "info-radar": "python3 radar.py --import-opml examples/subscriptions.opml",
+        "sjtu-calendar-sync": "python3 scripts/sjtu_calendar_sync.py --demo",
+        "ees-stay-monitor-skill": "python3 -I -B scripts/check_window.py --demo",
+        "qrwatch": "python -m qrwatch --demo",
+    }
+    entries = re.findall(
+        r"^- \[([^]]+)\]\(https://github\.com/Ferryyer/([^/)]+)\).*?`([^`]+)`$",
+        examples,
+        re.MULTILINE,
+    )
+    assert len(entries) == len(expected)
+    assert {(label, repo, command) for label, repo, command in entries} == {
+        (repo, repo, command) for repo, command in expected.items()
+    }
+    assert re.findall(r"`([^`]+)`", examples) == [entry[2] for entry in entries]
+
+
+def test_runtime_limits_are_visible_next_to_downloads():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    rows = {r.split("**")[1]: r for r in readme.splitlines() if r.startswith("| [**")}
+    assert "Python 3.11–3.13" in rows["giwaxs-agent"]
+    assert "Python 3.10+" in rows["battery-fast-charge-modeling"]
+    assert "Python 3.10+" in rows["info-radar"]
+    assert "Python 3.11+" in rows["qrwatch"] and "Windows" in rows["qrwatch"]
+    assert "Python 3.11+" in rows["sjtu-calendar-sync"]
+    assert "Python 3.9+" in rows["ees-stay-monitor-skill"]
+    assert "Zstd · Python 3.14+" in rows["session-reader"]
