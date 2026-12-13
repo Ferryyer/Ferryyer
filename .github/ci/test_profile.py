@@ -115,7 +115,7 @@ def test_both_catalog_views_have_chinese_and_english_links():
     assert sorted(routes) == ["downloads", "downloads/en", "index", "index/en"]
 
 
-def test_offline_demo_matches_its_version_and_checksum_list():
+def test_course_preview_and_offline_demo_share_one_version_and_checksum_list():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     intro = readme.split("| [**", 1)[0]
     assets = re.findall(
@@ -131,6 +131,11 @@ def test_offline_demo_matches_its_version_and_checksum_list():
     }
     assert f"[Demo ZIP · v{version}]" in intro
     assert "review-demo/index.html" in intro
+    assert re.findall(
+        r"\(https://ferryyer\.github\.io/demos/([^/]+)/v(\d+\.\d+\.\d+)/\)", intro
+    ) == [("sjtu-canvas-review", version)]
+    assert "Chinese" in intro and "在线试学" in intro
+    assert "answer key" in intro and "附自测答案" in intro
 
 
 def test_noncommercial_labels_link_to_the_correct_project_terms():

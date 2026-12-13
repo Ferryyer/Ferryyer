@@ -16,10 +16,10 @@
 
 [**项目与技能**](https://ferryyer.github.io/#index) · [**工具下载**](https://ferryyer.github.io/#downloads) · [Projects & skills](https://ferryyer.github.io/#index/en) · [Downloads & demos](https://ferryyer.github.io/#downloads/en) · [Home](https://ferryyer.github.io)
 
-**Try an offline lesson · 免登录体验复习页**<br>
-[Demo ZIP · v1.1.0](https://github.com/Ferryyer/sjtu-canvas-review/releases/download/v1.1.0/review-demo-1.1.0.zip) · [SHA256SUMS](https://github.com/Ferryyer/sjtu-canvas-review/releases/download/v1.1.0/SHA256SUMS)<br>
-Unzip and open `review-demo/index.html` for two sample lessons and six quiz questions. No account or Python needed.<br>
-解压后在浏览器打开 `review-demo/index.html`，试用两讲六题、例题分步提示与答题反馈。无需登录或安装 Python。
+**Try two statistics lessons · 免登录体验复习页**<br>
+[**在线试学 · Chinese preview**](https://ferryyer.github.io/demos/sjtu-canvas-review/v1.2.0/) · [Demo ZIP · v1.2.0](https://github.com/Ferryyer/sjtu-canvas-review/releases/download/v1.2.0/review-demo-1.2.0.zip) · [SHA256SUMS](https://github.com/Ferryyer/sjtu-canvas-review/releases/download/v1.2.0/SHA256SUMS)<br>
+Explore weighted means and medians with six practice questions. Print a worksheet with an optional answer key. For offline use, unzip and open `review-demo/index.html`. No account or Python needed.<br>
+用虚构数据练习加权平均数和中位数，共六道自测题。打印时可勾选「附自测答案」。离线版解压后打开 `review-demo/index.html`，无需登录或安装 Python。
 
 Use the project index to copy [Agent Skill](https://agentskills.io) commands. On the downloads page, **Check file** compares a package against the SHA-256 checksum for the displayed version. The file stays on your device.<br>
 项目目录可复制技能安装命令。在下载页选择 **核验文件**，浏览器会比对所列版本的 SHA-256，文件不会上传。
@@ -51,7 +51,7 @@ Projects marked **NC** use the PolyForm Noncommercial 1.0.0 license. 点击表�
 | [**macos-cleaner**](https://github.com/Ferryyer/macos-cleaner) | Read-only macOS APFS disk diagnostics, copy-on-write clone accounting & mechanically gated cleanup<br>macOS 磁盘空间只读审计、APFS 克隆核算与门控清理校验 | `Python stdlib` · `APFS` · `macOS` |
 | [**session-reader**](https://github.com/Ferryyer/session-reader) | Export individual Codex versions, Claude Code sessions and Paseo records to Markdown and JSONL<br>按版本导出 Codex 会话，或将 Claude Code 和 Paseo 记录转为可溯源的 Markdown 和 JSONL | `JSONL · Python 3.9+`<br>`Zstd · Python 3.14+`<br>[Wheel ↗](https://github.com/Ferryyer/session-reader/releases/latest) |
 | [**antigravity-auto-title**](https://github.com/Ferryyer/antigravity-auto-title) | Standalone Paseo plugin & zero-dependency session title generator with manual-rename protection<br>支持手动改名保护的会话自动命名插件与生成器 | `TypeScript` · `Node.js` · `Python` |
-| [**sjtu-canvas-review**](https://github.com/Ferryyer/sjtu-canvas-review) | Turn SJTU Canvas slides and subtitles into notes and interactive review pages, or try the offline demo<br>从课件和字幕制作笔记与交互式 HTML 复习页，也可离线试用 | `Python 3.12+` · `KaTeX`<br>[Wheel + ZIP ↗](https://github.com/Ferryyer/sjtu-canvas-review/releases/latest)<br>[Canvas 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review) · [HTML 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review-html) |
+| [**sjtu-canvas-review**](https://github.com/Ferryyer/sjtu-canvas-review) | Turn SJTU Canvas slides and subtitles into notes and printable lessons with offline math<br>从课件和字幕制作交互讲义，支持离线公式排版和打印自测 | `Python 3.12+` · `KaTeX`<br>[Wheel + ZIP ↗](https://github.com/Ferryyer/sjtu-canvas-review/releases/latest)<br>[Canvas 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review) · [HTML 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review-html) |
 | [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview multi-day events offline and sync SJTU schedules one way to iCloud or CalDAV<br>离线体验跨日活动预览，登录后将交大日程单向同步至 iCloud 或 CalDAV | `Python 3.11+` · `CalDAV`<br>[ZIP ↗](https://github.com/Ferryyer/sjtu-calendar-sync/releases/latest)<br>[NC](https://github.com/Ferryyer/sjtu-calendar-sync/blob/main/LICENSE) |
 | [**ees-stay-monitor-skill**](https://github.com/Ferryyer/ees-stay-monitor-skill) | Guide a stay check on the official EU EES portal with optional status alerts<br>通过欧盟 EES 官方页面核对申根停留期，按需提示状态变化 | `Agent Skill` · `Python 3.9+`<br>[ZIP ↗](https://github.com/Ferryyer/ees-stay-monitor-skill/releases/latest) |
 | [**qrwatch**](https://github.com/Ferryyer/qrwatch) | Preview QR detections on Windows and optionally send email alerts for new codes<br>在 Windows 桌面预览二维码检测结果，按摘要去重，可选邮件提醒 | `Python 3.11+` · `OpenCV` · `mss`<br>[Wheel ↗](https://github.com/Ferryyer/qrwatch/releases/latest) |
