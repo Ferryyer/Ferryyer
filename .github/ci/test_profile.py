@@ -67,3 +67,33 @@ def test_widget_update_matches_downloads():
         versions = [n for n in bundle.namelist() if Path(n).name == "VERSION"]
         assert len(versions) == 1
         assert bundle.read(versions[0]).decode().strip() == version
+
+
+def test_featured_downloads_target_the_project_release_not_an_asset_version():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    rows = [line for line in readme.splitlines() if line.startswith("| [**")]
+    assert "https://ferryyer.github.io/#index" in readme
+    expected = {
+        "battery-fast-charge-modeling": "Wheel",
+        "gpu-queue": "Mac DMG",
+        "info-radar": "ZIP",
+        "session-reader": "Wheel",
+    }
+    for name, label in expected.items():
+        (row,) = [line for line in rows if line.startswith(f"| [**{name}**]")]
+        assert f"[{label} ↗](https://github.com/Ferryyer/{name}/releases/latest)" in row
+    assert "gpu-queue/blob/main/docs/widget-update-1.1.4.md" in readme
+
+
+def test_canvas_project_links_both_skills():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    (row,) = [
+        line
+        for line in readme.splitlines()
+        if line.startswith("| [**sjtu-canvas-review**]")
+    ]
+    source = "https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/"
+    assert re.findall(re.escape(source) + r"([a-z-]+)\)", row) == [
+        "sjtu-canvas-review",
+        "sjtu-canvas-review-html",
+    ]

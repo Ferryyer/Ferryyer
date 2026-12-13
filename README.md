@@ -14,21 +14,26 @@
 
 ## Open Source & Agent Skills
 
-Install any project's [Agent Skill](https://agentskills.io) with `npx skills add Ferryyer/<repo>` · Interactive stage at [**ferryyer.github.io ↗**](https://ferryyer.github.io)
+[**搜索项目和复制安装命令 / Search projects & skills ↗**](https://ferryyer.github.io/#index) · [互动主页 / Home](https://ferryyer.github.io)
+
+Install a project's [Agent Skill](https://agentskills.io) with `npx skills add Ferryyer/<repo>`.
+For a local CLI, follow its README or use the linked GitHub release.
+技能安装命令和工具本体分开提供。要运行命令行工具，请查看项目说明或下载发行包。
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**giwaxs-agent**](https://github.com/Ferryyer/giwaxs-agent) | Deterministic 8-node multi-agent GIWAXS scattering, crystal orientation & perovskite phase analysis<br>掠入射广角 X 射线散射多智能体分析与钙钛矿相鉴定管线 | `Python` · `pyFAI` · `SciPy` · `lmfit` · `LangGraph` |
-| [**battery-fast-charge-modeling**](https://github.com/Ferryyer/battery-fast-charge-modeling) | Reproducible Li-ion fast-charging SOH/EoL degradation modeling, Pareto optimization & leakage audit<br>可复现锂电池快充寿命建模、Pareto 寻优与结论对抗审计 | `Python` · `scikit-learn` · `Pareto` |
+| [**giwaxs-agent**](https://github.com/Ferryyer/giwaxs-agent) | Integrate calibrated GIWAXS frames, fit Bragg peaks and review orientation and phase candidates<br>用配套校准处理 GIWAXS 图像，拟合衍射峰并复核取向与候选物相 | `Python` · `pyFAI` · `SciPy` · `LangGraph` |
+| [**battery-fast-charge-modeling**](https://github.com/Ferryyer/battery-fast-charge-modeling) | Check cell splits, compare SOH models and audit fast-charge lifetime estimates<br>预览训练与测试分组，比较电池衰减模型并审计快充寿命估计 | `Python` · `NumPy` · `SciPy`<br>[Wheel ↗](https://github.com/Ferryyer/battery-fast-charge-modeling/releases/latest) |
 | [**multica-pr-autopilot**](https://github.com/Ferryyer/multica-pr-autopilot) | Deterministic PR delivery, `bwrap` read-only AI code review sandbox, batch `merge-tree` & Feishu CAS bridge<br>确定性 PR 交付、只读审查沙箱、批量合流与飞书交互审批引擎 | `Python` · `Git` · `bubblewrap` · `SQLite` |
-| [**PaperQuay**](https://github.com/Ferryyer/PaperQuay) | Local-first AI paper workspace with keyless MinerU PDF→Markdown, cover grid, Zotero & local RAG<br>支持免 Key MinerU 轻量解析与封面网格的本地 AI 论文工作台 | `Electron` · `React` · `TypeScript` · `SQLite` |
-| [**gpu-queue**](https://github.com/Ferryyer/gpu-queue) | Inspire Queue: SSH-backed GPU task queue, web console, macOS widget & unified workbench<br>个人 SSH GPU 任务队列、网页任务台与 Mac 统一工作台 | `Dart` · `Flutter` · `Python` · `SSH` |
-| [**info-radar**](https://github.com/Ferryyer/info-radar) | Zero-paid-API, zero-dependency Python stdlib RSS/Atom/arXiv radar with SQLite dedup & daily briefings<br>零付费 API 纯标准库信息雷达与每日 Markdown 简报 | `Python stdlib` · `SQLite` |
+| [**PaperQuay**](https://github.com/Ferryyer/PaperQuay) | Manage a local paper library and check PDFs before sending them to MinerU in this fork<br>在此分支管理本地论文库，上传至 MinerU 前检查 PDF 页数与大小 | `Electron` · `React` · `SQLite` |
+| [**gpu-queue**](https://github.com/Ferryyer/gpu-queue) | Review SSH-backed GPU jobs in the web console or macOS workbench and start them explicitly<br>通过网页任务台或 Mac 工作台查看 SSH 队列，手动确认任务启动 | `Flutter` · `Python` · `SSH`<br>[Mac DMG ↗](https://github.com/Ferryyer/gpu-queue/releases/latest) |
+| [**info-radar**](https://github.com/Ferryyer/info-radar) | Preview OPML imports offline and turn filtered RSS, Atom and arXiv feeds into Markdown digests<br>离线预览 OPML 订阅，筛选 RSS、Atom 和 arXiv 并生成 Markdown 简报 | `Python stdlib` · `SQLite`<br>[ZIP ↗](https://github.com/Ferryyer/info-radar/releases/latest) |
 | [**macos-cleaner**](https://github.com/Ferryyer/macos-cleaner) | Read-only macOS APFS disk diagnostics, copy-on-write clone accounting & mechanically gated cleanup<br>macOS 磁盘空间只读审计、APFS 克隆核算与门控清理校验 | `Python stdlib` · `APFS` · `macOS` |
-| [**session-reader**](https://github.com/Ferryyer/session-reader) | Read-only local transcript discovery, snapshot-bounded JSONL export & traceable Markdown rendering<br>本地智能体会话只读提取与溯源 Markdown 渲染工具 | `Python stdlib` · `SQLite` · `CLI` |
+| [**session-reader**](https://github.com/Ferryyer/session-reader) | Export selected Codex, Claude Code and Paseo sessions as JSONL and traceable Markdown<br>按来源和会话 ID 只读导出本地记录，保留 Markdown 与原始记录的对应关系 | `Python stdlib` · `SQLite`<br>[Wheel ↗](https://github.com/Ferryyer/session-reader/releases/latest) |
 | [**antigravity-auto-title**](https://github.com/Ferryyer/antigravity-auto-title) | Standalone Paseo plugin & zero-dependency session title generator with manual-rename protection<br>支持手动改名保护的会话自动命名插件与生成器 | `TypeScript` · `Node.js` · `Python` |
-| [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview-first one-way campus schedule sync to iCloud / Apple Calendar / CalDAV<br>预览优先的日程单向 CalDAV / iCloud 同步工具 | `Python` · `CalDAV` |
-| [**ees-stay-monitor-skill**](https://github.com/Ferryyer/ees-stay-monitor-skill) | Privacy-safe checker & quiet recurring monitor for official EU EES Schengen 90/180-day stay limits<br>隐私安全的欧盟 EES 申根停留期核查与静默监控 | `Agent Skill` |
+| [**sjtu-canvas-review**](https://github.com/Ferryyer/sjtu-canvas-review) | Prepare notes from SJTU Canvas courseware and timestamped subtitles, then build interactive HTML review pages<br>整理交大 Canvas 课件和带时间戳的课堂字幕，生成笔记与互动复习页 | `Python` · `KaTeX`<br>[Canvas 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review) · [HTML 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review-html) |
+| [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview SJTU events and sync one way to a uniquely named iCloud or CalDAV calendar<br>预览交大日程后单向同步至 iCloud 或 CalDAV 日历，重名时停止选择 | `Python` · `CalDAV` |
+| [**ees-stay-monitor-skill**](https://github.com/Ferryyer/ees-stay-monitor-skill) | Guide a stay check on the official EU EES portal with optional status alerts<br>通过欧盟 EES 官方页面核对申根停留期，按需提示状态变化 | `Agent Skill` |
 | [**qrwatch**](https://github.com/Ferryyer/qrwatch) | Privacy-safe desktop QR-code watcher with dry-run defaults, SHA-256 dedup & SMTP alerts<br>默认 Dry-Run、SHA-256 去重的隐私安全桌面二维码巡检 | `Python` · `OpenCV` · `mss` |
 
 ---
@@ -72,7 +77,9 @@ Install any project's [Agent Skill](https://agentskills.io) with `npx skills add
 
 #### 软件更新
 
-当前版本：**1.1.3**。本版改善小组件字体与系统深色模式下的控件显示一致性。
+小组件自动更新入口仍提供 **1.1.3**。若 1.1.2 更新器提示“安装包文件清单不符”，请查看
+[1.1.4 手动修复步骤](https://github.com/Ferryyer/gpu-queue/blob/main/docs/widget-update-1.1.4.md)。
+[小组件 ZIP 校验和](https://github.com/Ferryyer/gpu-queue/blob/main/downloads/SHA256SUMS)与上方 Mac 主程序的 DMG 校验和分开提供。
 
 网页排版修复已在独立仓库更新；桌面插件升级不会更新服务器网页，网页服务需同步新版源码。
 
