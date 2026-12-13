@@ -69,7 +69,7 @@ def test_widget_update_matches_downloads():
         assert bundle.read(versions[0]).decode().strip() == version
 
 
-def test_featured_downloads_target_the_project_release_not_an_asset_version():
+def test_project_downloads_link_to_their_own_latest_releases():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     rows = [line for line in readme.splitlines() if line.startswith("| [**")]
     assert "https://ferryyer.github.io/#index" in readme
@@ -78,10 +78,15 @@ def test_featured_downloads_target_the_project_release_not_an_asset_version():
         "gpu-queue": "Mac DMG",
         "info-radar": "ZIP",
         "session-reader": "Wheel",
+        "sjtu-canvas-review": "Wheel + ZIP",
     }
     for name, label in expected.items():
         (row,) = [line for line in rows if line.startswith(f"| [**{name}**]")]
         assert f"[{label} ↗](https://github.com/Ferryyer/{name}/releases/latest)" in row
+    targets = re.findall(
+        r"https://github\.com/Ferryyer/([^/]+)/releases/([^)]+)\)", "\n".join(rows)
+    )
+    assert sorted(targets) == sorted((repo, "latest") for repo in expected)
     assert "gpu-queue/blob/main/docs/widget-update-1.1.4.md" in readme
 
 
@@ -97,3 +102,46 @@ def test_canvas_project_links_both_skills():
         "sjtu-canvas-review",
         "sjtu-canvas-review-html",
     ]
+
+
+def test_both_catalog_views_have_chinese_and_english_links():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    intro = readme.split("| [**", 1)[0]
+    routes = re.findall(r"\(https://ferryyer\.github\.io/#([^)]+)\)", intro)
+    assert sorted(routes) == ["downloads", "downloads/en", "index", "index/en"]
+
+
+def test_offline_demo_matches_its_version_and_checksum_list():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    intro = readme.split("| [**", 1)[0]
+    assets = re.findall(
+        r"\(https://github\.com/Ferryyer/sjtu-canvas-review/releases/download/"
+        r"v(\d+\.\d+\.\d+)/([^/)]+)\)",
+        intro,
+    )
+    assert len(assets) == 2
+    version = assets[0][0]
+    assert set(assets) == {
+        (version, f"review-demo-{version}.zip"),
+        (version, "SHA256SUMS"),
+    }
+    assert f"[Demo ZIP · v{version}]" in intro
+    assert "review-demo/index.html" in intro
+
+
+def test_noncommercial_labels_link_to_the_correct_project_terms():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert "PolyForm Noncommercial 1.0.0" in readme
+    labelled = set()
+    for row in readme.splitlines():
+        if not row.startswith("| [**") or "[NC]" not in row:
+            continue
+        repo = row.split("**")[1]
+        assert f"[NC](https://github.com/Ferryyer/{repo}/blob/main/LICENSE)" in row
+        labelled.add(repo)
+    assert labelled == {
+        "battery-fast-charge-modeling",
+        "giwaxs-agent",
+        "info-radar",
+        "sjtu-calendar-sync",
+    }

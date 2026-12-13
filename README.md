@@ -12,29 +12,35 @@
 
 <br/>
 
-## Open Source & Agent Skills
+## Projects & Agent Skills · 项目与技能
 
-[**搜索项目和复制安装命令 / Search projects & skills ↗**](https://ferryyer.github.io/#index) · [互动主页 / Home](https://ferryyer.github.io)
+[**项目与技能**](https://ferryyer.github.io/#index) · [**工具下载**](https://ferryyer.github.io/#downloads) · [Projects & skills](https://ferryyer.github.io/#index/en) · [Downloads & demos](https://ferryyer.github.io/#downloads/en) · [Home](https://ferryyer.github.io)
 
-Install a project's [Agent Skill](https://agentskills.io) with `npx skills add Ferryyer/<repo>`.
-For a local CLI, follow its README or use the linked GitHub release.
-技能安装命令和工具本体分开提供。要运行命令行工具，请查看项目说明或下载发行包。
+**Try an offline lesson · 免登录体验复习页**<br>
+[Demo ZIP · v1.1.0](https://github.com/Ferryyer/sjtu-canvas-review/releases/download/v1.1.0/review-demo-1.1.0.zip) · [SHA256SUMS](https://github.com/Ferryyer/sjtu-canvas-review/releases/download/v1.1.0/SHA256SUMS)<br>
+Unzip and open `review-demo/index.html` for two sample lessons and six quiz questions. No account or Python needed.<br>
+解压后在浏览器打开 `review-demo/index.html`，试用两讲六题、例题分步提示与答题反馈。无需登录或安装 Python。
 
-| Project | What it does | Stack |
+Use the project index to copy an [Agent Skill](https://agentskills.io) command. For local tools, the downloads page lists requirements and links to GitHub releases.<br>
+项目目录可复制技能安装命令。下载页列出运行条件、发行包和离线示例。
+
+Projects marked **NC** use the PolyForm Noncommercial 1.0.0 license. 点击表中的 **NC** 查看各项目的非商用许可原文。
+
+| Project | What it does | Tools & downloads |
 | :--- | :--- | :--- |
-| [**giwaxs-agent**](https://github.com/Ferryyer/giwaxs-agent) | Integrate calibrated GIWAXS frames, fit Bragg peaks and review orientation and phase candidates<br>用配套校准处理 GIWAXS 图像，拟合衍射峰并复核取向与候选物相 | `Python` · `pyFAI` · `SciPy` · `LangGraph` |
-| [**battery-fast-charge-modeling**](https://github.com/Ferryyer/battery-fast-charge-modeling) | Check cell splits, compare SOH models and audit fast-charge lifetime estimates<br>预览训练与测试分组，比较电池衰减模型并审计快充寿命估计 | `Python` · `NumPy` · `SciPy`<br>[Wheel ↗](https://github.com/Ferryyer/battery-fast-charge-modeling/releases/latest) |
+| [**giwaxs-agent**](https://github.com/Ferryyer/giwaxs-agent) | Integrate calibrated GIWAXS frames, fit Bragg peaks and review orientation and phase candidates<br>用配套校准处理 GIWAXS 图像，拟合衍射峰并复核取向与候选物相 | `Python` · `pyFAI` · `SciPy` · `LangGraph`<br>[NC](https://github.com/Ferryyer/giwaxs-agent/blob/main/LICENSE) |
+| [**battery-fast-charge-modeling**](https://github.com/Ferryyer/battery-fast-charge-modeling) | Preview cell splits, compare SOH models and audit lifetime estimates with a chosen observation window<br>预览训练和测试分组，比较 SOH 模型，自选观测窗口审计寿命估计 | `Python` · `NumPy` · `SciPy`<br>[Wheel ↗](https://github.com/Ferryyer/battery-fast-charge-modeling/releases/latest)<br>[NC](https://github.com/Ferryyer/battery-fast-charge-modeling/blob/main/LICENSE) |
 | [**multica-pr-autopilot**](https://github.com/Ferryyer/multica-pr-autopilot) | Deterministic PR delivery, `bwrap` read-only AI code review sandbox, batch `merge-tree` & Feishu CAS bridge<br>确定性 PR 交付、只读审查沙箱、批量合流与飞书交互审批引擎 | `Python` · `Git` · `bubblewrap` · `SQLite` |
 | [**PaperQuay**](https://github.com/Ferryyer/PaperQuay) | Manage a local paper library and check PDFs before sending them to MinerU in this fork<br>在此分支管理本地论文库，上传至 MinerU 前检查 PDF 页数与大小 | `Electron` · `React` · `SQLite` |
 | [**gpu-queue**](https://github.com/Ferryyer/gpu-queue) | Review SSH-backed GPU jobs in the web console or macOS workbench and start them explicitly<br>通过网页任务台或 Mac 工作台查看 SSH 队列，手动确认任务启动 | `Flutter` · `Python` · `SSH`<br>[Mac DMG ↗](https://github.com/Ferryyer/gpu-queue/releases/latest) |
-| [**info-radar**](https://github.com/Ferryyer/info-radar) | Preview OPML imports offline and turn filtered RSS, Atom and arXiv feeds into Markdown digests<br>离线预览 OPML 订阅，筛选 RSS、Atom 和 arXiv 并生成 Markdown 简报 | `Python stdlib` · `SQLite`<br>[ZIP ↗](https://github.com/Ferryyer/info-radar/releases/latest) |
+| [**info-radar**](https://github.com/Ferryyer/info-radar) | Preview OPML imports offline and turn filtered RSS, Atom and arXiv feeds into Markdown digests<br>离线预览 OPML 订阅，筛选 RSS、Atom 和 arXiv 并生成 Markdown 简报 | `Python stdlib` · `SQLite`<br>[ZIP ↗](https://github.com/Ferryyer/info-radar/releases/latest)<br>[NC](https://github.com/Ferryyer/info-radar/blob/main/LICENSE) |
 | [**macos-cleaner**](https://github.com/Ferryyer/macos-cleaner) | Read-only macOS APFS disk diagnostics, copy-on-write clone accounting & mechanically gated cleanup<br>macOS 磁盘空间只读审计、APFS 克隆核算与门控清理校验 | `Python stdlib` · `APFS` · `macOS` |
-| [**session-reader**](https://github.com/Ferryyer/session-reader) | Export selected Codex, Claude Code and Paseo sessions as JSONL and traceable Markdown<br>按来源和会话 ID 只读导出本地记录，保留 Markdown 与原始记录的对应关系 | `Python stdlib` · `SQLite`<br>[Wheel ↗](https://github.com/Ferryyer/session-reader/releases/latest) |
+| [**session-reader**](https://github.com/Ferryyer/session-reader) | Export individual Codex versions, Claude Code sessions and Paseo records to Markdown and JSONL<br>按版本导出 Codex 会话，或将 Claude Code 和 Paseo 记录转为可溯源的 Markdown 和 JSONL | `JSONL · Python 3.9+`<br>`Zstd · Python 3.14+`<br>[Wheel ↗](https://github.com/Ferryyer/session-reader/releases/latest) |
 | [**antigravity-auto-title**](https://github.com/Ferryyer/antigravity-auto-title) | Standalone Paseo plugin & zero-dependency session title generator with manual-rename protection<br>支持手动改名保护的会话自动命名插件与生成器 | `TypeScript` · `Node.js` · `Python` |
-| [**sjtu-canvas-review**](https://github.com/Ferryyer/sjtu-canvas-review) | Prepare notes from SJTU Canvas courseware and timestamped subtitles, then build interactive HTML review pages<br>整理交大 Canvas 课件和带时间戳的课堂字幕，生成笔记与互动复习页 | `Python` · `KaTeX`<br>[Canvas 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review) · [HTML 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review-html) |
-| [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview SJTU events and sync one way to a uniquely named iCloud or CalDAV calendar<br>预览交大日程后单向同步至 iCloud 或 CalDAV 日历，重名时停止选择 | `Python` · `CalDAV` |
+| [**sjtu-canvas-review**](https://github.com/Ferryyer/sjtu-canvas-review) | Turn SJTU Canvas slides and subtitles into notes and interactive review pages, or try the offline demo<br>从课件和字幕制作笔记与交互式 HTML 复习页，也可离线试用 | `Python 3.12+` · `KaTeX`<br>[Wheel + ZIP ↗](https://github.com/Ferryyer/sjtu-canvas-review/releases/latest)<br>[Canvas 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review) · [HTML 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review-html) |
+| [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview SJTU events and sync one way to a uniquely named iCloud or CalDAV calendar<br>预览交大日程后单向同步至 iCloud 或 CalDAV 日历，重名时停止选择 | `Python` · `CalDAV`<br>[NC](https://github.com/Ferryyer/sjtu-calendar-sync/blob/main/LICENSE) |
 | [**ees-stay-monitor-skill**](https://github.com/Ferryyer/ees-stay-monitor-skill) | Guide a stay check on the official EU EES portal with optional status alerts<br>通过欧盟 EES 官方页面核对申根停留期，按需提示状态变化 | `Agent Skill` |
-| [**qrwatch**](https://github.com/Ferryyer/qrwatch) | Privacy-safe desktop QR-code watcher with dry-run defaults, SHA-256 dedup & SMTP alerts<br>默认 Dry-Run、SHA-256 去重的隐私安全桌面二维码巡检 | `Python` · `OpenCV` · `mss` |
+| [**qrwatch**](https://github.com/Ferryyer/qrwatch) | Preview QR detections on Windows and optionally send email alerts for new codes<br>在 Windows 桌面预览二维码检测结果，按摘要去重，可选邮件提醒 | `Python` · `OpenCV` · `mss` |
 
 ---
 
@@ -54,7 +60,7 @@ For a local CLI, follow its README or use the linked GitHub release.
 
 **[下载最新 Mac 版本与 SHA-256 校验和](https://github.com/Ferryyer/gpu-queue/releases/latest)** · [源码仓库](https://github.com/Ferryyer/gpu-queue)
 
-适用 Apple Silicon、macOS 13+。下载 DMG，退出旧应用后拖入 Applications；SSH 配置与钥匙串保持原有设置。
+适用 Apple Silicon、macOS 13+。当前 DMG 未经 Apple 公证。请先核对同版校验和，退出旧应用后拖入 Applications。原有 SSH 配置与钥匙串保持不变。
 
 <details>
 <summary><b>GPU 任务台 · macOS 桌面小组件（旧版安装与更新）</b></summary>
