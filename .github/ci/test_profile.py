@@ -138,24 +138,6 @@ def test_course_preview_and_offline_demo_share_one_version_and_checksum_list():
     assert "answer key" in intro and "附自测答案" in intro
 
 
-def test_noncommercial_labels_link_to_the_correct_project_terms():
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    assert "PolyForm Noncommercial 1.0.0" in readme
-    labelled = set()
-    for row in readme.splitlines():
-        if not row.startswith("| [**") or "[NC]" not in row:
-            continue
-        repo = row.split("**")[1]
-        assert f"[NC](https://github.com/Ferryyer/{repo}/blob/main/LICENSE)" in row
-        labelled.add(repo)
-    assert labelled == {
-        "battery-fast-charge-modeling",
-        "giwaxs-agent",
-        "info-radar",
-        "sjtu-calendar-sync",
-    }
-
-
 def test_offline_examples_stay_with_their_project_and_preview_options():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     intro = readme.partition("| [**")[0]

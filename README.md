@@ -38,21 +38,19 @@ Install the wheel and dependencies for the battery and QR demos. For the three Z
 
 </details>
 
-Projects marked **NC** use the PolyForm Noncommercial 1.0.0 license. 点击表中的 **NC** 查看各项目的非商用许可原文。
-
 | Project | What it does | Tools & downloads |
 | :--- | :--- | :--- |
-| [**giwaxs-agent**](https://github.com/Ferryyer/giwaxs-agent) | Integrate calibrated GIWAXS frames, fit Bragg peaks and review orientation and phase candidates<br>用配套校准处理 GIWAXS 图像，拟合衍射峰并复核取向与候选物相 | `Python 3.11–3.13` · `pyFAI` · `SciPy` · `LangGraph`<br>[Wheel ↗](https://github.com/Ferryyer/giwaxs-agent/releases/latest)<br>[NC](https://github.com/Ferryyer/giwaxs-agent/blob/main/LICENSE) |
-| [**battery-fast-charge-modeling**](https://github.com/Ferryyer/battery-fast-charge-modeling) | Preview cell splits, compare SOH models and audit lifetime estimates with a chosen observation window<br>预览训练和测试分组，比较 SOH 模型，自选观测窗口审计寿命估计 | `Python 3.10+` · `NumPy` · `SciPy`<br>[Wheel ↗](https://github.com/Ferryyer/battery-fast-charge-modeling/releases/latest)<br>[NC](https://github.com/Ferryyer/battery-fast-charge-modeling/blob/main/LICENSE) |
+| [**giwaxs-agent**](https://github.com/Ferryyer/giwaxs-agent) | Integrate calibrated GIWAXS frames, fit Bragg peaks and review orientation and phase candidates<br>用配套校准处理 GIWAXS 图像，拟合衍射峰并复核取向与候选物相 | `Python 3.11–3.13` · `pyFAI` · `SciPy` · `LangGraph`<br>[Wheel ↗](https://github.com/Ferryyer/giwaxs-agent/releases/latest) |
+| [**battery-fast-charge-modeling**](https://github.com/Ferryyer/battery-fast-charge-modeling) | Preview cell splits, compare SOH models and audit lifetime estimates with a chosen observation window<br>预览训练和测试分组，比较 SOH 模型，自选观测窗口审计寿命估计 | `Python 3.10+` · `NumPy` · `SciPy`<br>[Wheel ↗](https://github.com/Ferryyer/battery-fast-charge-modeling/releases/latest) |
 | [**multica-pr-autopilot**](https://github.com/Ferryyer/multica-pr-autopilot) | Deterministic PR delivery, `bwrap` read-only AI code review sandbox, batch `merge-tree` & Feishu CAS bridge<br>确定性 PR 交付、只读审查沙箱、批量合流与飞书交互审批引擎 | `Python` · `Git` · `bubblewrap` · `SQLite` |
 | [**PaperQuay**](https://github.com/Ferryyer/PaperQuay) | Manage a local paper library and check PDFs before sending them to MinerU in this fork<br>在此分支管理本地论文库，上传至 MinerU 前检查 PDF 页数与大小 | `Electron` · `React` · `SQLite` |
 | [**gpu-queue**](https://github.com/Ferryyer/gpu-queue) | Review SSH-backed GPU jobs in the web console or macOS workbench and start them explicitly<br>通过网页任务台或 Mac 工作台查看 SSH 队列，手动确认任务启动 | `Flutter` · `Python` · `SSH`<br>[Mac DMG ↗](https://github.com/Ferryyer/gpu-queue/releases/latest) |
-| [**info-radar**](https://github.com/Ferryyer/info-radar) | Preview OPML imports, save RSS and Atom digests and search saved articles offline<br>预览 OPML 订阅，生成 RSS、Atom 和 arXiv 简报，离线检索已保存的文章 | `Python 3.10+` · `SQLite`<br>[ZIP ↗](https://github.com/Ferryyer/info-radar/releases/latest)<br>[NC](https://github.com/Ferryyer/info-radar/blob/main/LICENSE) |
+| [**info-radar**](https://github.com/Ferryyer/info-radar) | Preview OPML imports, save RSS and Atom digests and search saved articles offline<br>预览 OPML 订阅，生成 RSS、Atom 和 arXiv 简报，离线检索已保存的文章 | `Python 3.10+` · `SQLite`<br>[ZIP ↗](https://github.com/Ferryyer/info-radar/releases/latest) |
 | [**macos-cleaner**](https://github.com/Ferryyer/macos-cleaner) | Read-only macOS APFS disk diagnostics, copy-on-write clone accounting & mechanically gated cleanup<br>macOS 磁盘空间只读审计、APFS 克隆核算与门控清理校验 | `Python stdlib` · `APFS` · `macOS` |
 | [**session-reader**](https://github.com/Ferryyer/session-reader) | Export individual Codex versions, Claude Code sessions and Paseo records to Markdown and JSONL<br>按版本导出 Codex 会话，或将 Claude Code 和 Paseo 记录转为可溯源的 Markdown 和 JSONL | `JSONL · Python 3.9+`<br>`Zstd · Python 3.14+`<br>[Wheel ↗](https://github.com/Ferryyer/session-reader/releases/latest) |
 | [**antigravity-auto-title**](https://github.com/Ferryyer/antigravity-auto-title) | Standalone Paseo plugin & zero-dependency session title generator with manual-rename protection<br>支持手动改名保护的会话自动命名插件与生成器 | `TypeScript` · `Node.js` · `Python` |
 | [**sjtu-canvas-review**](https://github.com/Ferryyer/sjtu-canvas-review) | Turn SJTU Canvas slides and subtitles into notes and printable lessons with offline math<br>从课件和字幕制作交互讲义，支持离线公式排版和打印自测 | `Python 3.12+` · `KaTeX`<br>[Wheel + ZIP ↗](https://github.com/Ferryyer/sjtu-canvas-review/releases/latest)<br>[Canvas 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review) · [HTML 技能](https://github.com/Ferryyer/sjtu-canvas-review/tree/main/skills/sjtu-canvas-review-html) |
-| [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview multi-day events offline and sync SJTU schedules one way to iCloud or CalDAV<br>离线体验跨日活动预览，登录后将交大日程单向同步至 iCloud 或 CalDAV | `Python 3.11+` · `CalDAV`<br>[ZIP ↗](https://github.com/Ferryyer/sjtu-calendar-sync/releases/latest)<br>[NC](https://github.com/Ferryyer/sjtu-calendar-sync/blob/main/LICENSE) |
+| [**sjtu-calendar-sync**](https://github.com/Ferryyer/sjtu-calendar-sync) | Preview multi-day events offline and sync SJTU schedules one way to iCloud or CalDAV<br>离线体验跨日活动预览，登录后将交大日程单向同步至 iCloud 或 CalDAV | `Python 3.11+` · `CalDAV`<br>[ZIP ↗](https://github.com/Ferryyer/sjtu-calendar-sync/releases/latest) |
 | [**ees-stay-monitor-skill**](https://github.com/Ferryyer/ees-stay-monitor-skill) | Guide a stay check on the official EU EES portal with optional status alerts<br>通过欧盟 EES 官方页面核对申根停留期，按需提示状态变化 | `Agent Skill` · `Python 3.9+`<br>[ZIP ↗](https://github.com/Ferryyer/ees-stay-monitor-skill/releases/latest) |
 | [**qrwatch**](https://github.com/Ferryyer/qrwatch) | Preview QR detections on Windows and optionally send email alerts for new codes<br>在 Windows 桌面预览二维码检测结果，按摘要去重，可选邮件提醒 | `Python 3.11+` · `OpenCV` · `mss`<br>[Wheel ↗](https://github.com/Ferryyer/qrwatch/releases/latest) |
 
@@ -113,6 +111,8 @@ Projects marked **NC** use the PolyForm Noncommercial 1.0.0 license. 点击表�
 旧插件的更新信息和历史安装包继续保留在此主页仓库，兼容已安装版本；完整源码、测试及新版下载现已集中到独立项目。
 
 </details>
+
+<sub>Code in this repository is MIT-licensed; profile text and artwork are © Ferryyer, all rights reserved. See [NOTICE](NOTICE.md). 代码采用 MIT 许可，个人资料与图片保留所有权利。</sub>
 
 <br/>
 
